@@ -1,0 +1,12 @@
+# Notebook (tested with: pandas 3.0, numpy 2.5, scikit-learn 1.9, xgboost 3.4, shap 0.54, Python 3.12)
+numpy
+pandas>=2.0
+scipy
+scikit-learn>=1.5
+xgboost>=2.0
+shap
+matplotlib
+joblib
+py7zr
+openpyxl
+jupyter

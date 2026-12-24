@@ -1,0 +1,6 @@
+# Streamlit app (deployment)
+streamlit>=1.52
+pandas>=2.0
+numpy>=1.26
+plotly>=5.20
+xgboost>=2.0
